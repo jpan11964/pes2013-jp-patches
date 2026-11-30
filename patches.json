@@ -57,6 +57,35 @@
      "sha256": "2e35d75061663b31448b63c6c3be32a26a6c888aa9f8a5aaa6092c5e0cb19ca2"
     }
    ]
+  },
+  {
+   "id": "classic-2425",
+   "version": 1,
+   "name_th": "Pes 2013 classic JP patch 24-25 v.1",
+   "name_en": "Pes 2013 classic JP patch 24-25 v.1",
+   "desc_th": "ฤดูกาล 2024/25",
+   "desc_en": "Season 2024/25",
+   "file": "classic-2425-v1.zip",
+   "size": 5004710215,
+   "unpacked": 5004707855,
+   "sha256": "8c1edea579b022323ad0a4622ccadb5f2e1ae9a2e9c62909b8db468ddbf8b896",
+   "parts": [
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2425-v1.zip.001",
+     "size": 1900000000,
+     "sha256": "a57246009d8bdfc05771f06b240e5ceb841c651073ad09e4fd428b00917bdde9"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2425-v1.zip.002",
+     "size": 1900000000,
+     "sha256": "652c6009b5c6953fa830832b96eceb54a5c098f7f471080fcffe61b8ae94813e"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2425-v1.zip.003",
+     "size": 1204710215,
+     "sha256": "3cfcfe7608979b2b9a869e03d4df1346ab8975225bae2c01b1e3544efa87d95e"
+    }
+   ]
   }
  ]
 }
