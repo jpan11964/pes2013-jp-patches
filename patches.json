@@ -1,0 +1,33 @@
+{
+ "patches": [
+  {
+   "id": "jp-1213",
+   "version": 1,
+   "name_th": "Pes 2013 JP patch 12-13 v1.3",
+   "name_en": "Pes 2013 JP patch 12-13 v1.3",
+   "desc_th": "ฤดูกาล 2012/13",
+   "desc_en": "Season 2012/13",
+   "file": "jp-1213-v1.zip",
+   "size": 4409347220,
+   "unpacked": 4409324036,
+   "sha256": "cce75427eae3d155effb99873c981a787758960bdee2d4dad1cbc02652e07a12",
+   "parts": [
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jp-1213-v1.zip.001",
+     "size": 1900000000,
+     "sha256": "2c978eb9b6968643eab9191f7abdf7dbfb38c3ddf5100e8fa665523f72070c01"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jp-1213-v1.zip.002",
+     "size": 1900000000,
+     "sha256": "c8938b09b536e5c7b2ffec08e061b90daa20d10b74c0b8d02231fc59f4b467a9"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jp-1213-v1.zip.003",
+     "size": 609347220,
+     "sha256": "c3e853456c7e5e0799412c1cdcf619ddeb222ae7b3d0cf6b90a9593892bd3de3"
+    }
+   ]
+  }
+ ]
+}
