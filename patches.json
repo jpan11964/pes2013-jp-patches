@@ -149,6 +149,44 @@
      "sha256": "1c7a483883b35820082686e9c1dcd782bdfc9fbc632c7de79be3442d81d91935"
     }
    ]
+  },
+  {
+   "id": "thai-names",
+   "version": 1,
+   "name_th": "ภาษาไทย: เมนู + พากย์ไทยเรียกชื่อ",
+   "name_en": "Thai: menu + Thai commentary with names",
+   "desc_th": "เมนูไทย + พากย์ไทย (เสียง ES) เรียกชื่อนักเตะตามแพท 12/13 · ใส่ไว้บนสุด",
+   "desc_en": "Thai menu + Thai commentary (ES voice) calling player names (12/13 patch) · put it on top",
+   "file": "thai-names-v1.zip",
+   "size": 1055650958,
+   "unpacked": 1055649792,
+   "sha256": "f3ef9859fba127d648e2b10529c3007e677b9e44b416efa179b72c871b844801",
+   "parts": [
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/thai-names-v1.zip.001",
+     "size": 1055650958,
+     "sha256": "f3ef9859fba127d648e2b10529c3007e677b9e44b416efa179b72c871b844801"
+    }
+   ]
+  },
+  {
+   "id": "thai-nonames",
+   "version": 1,
+   "name_th": "ภาษาไทย: เมนู + พากย์ไทยไม่เรียกชื่อ",
+   "name_en": "Thai: menu + Thai commentary, no names",
+   "desc_th": "เมนูไทย + พากย์ไทย (เสียง ES) ไม่เรียกชื่อนักเตะ · ใส่ไว้บนสุด",
+   "desc_en": "Thai menu + Thai commentary (ES voice) without player names · put it on top",
+   "file": "thai-nonames-v1.zip",
+   "size": 643478670,
+   "unpacked": 643477504,
+   "sha256": "06142bb711789ecb6e55473b067f7f8ff6ec223d4afa9319f9bb20e7d8c7f2ac",
+   "parts": [
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/thai-nonames-v1.zip.001",
+     "size": 643478670,
+     "sha256": "06142bb711789ecb6e55473b067f7f8ff6ec223d4afa9319f9bb20e7d8c7f2ac"
+    }
+   ]
   }
  ]
 }
