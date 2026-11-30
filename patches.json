@@ -28,6 +28,35 @@
      "sha256": "c3e853456c7e5e0799412c1cdcf619ddeb222ae7b3d0cf6b90a9593892bd3de3"
     }
    ]
+  },
+  {
+   "id": "jp-1314",
+   "version": 1,
+   "name_th": "Pes 2013 JP patch 13-14 v1.3",
+   "name_en": "Pes 2013 JP patch 13-14 v1.3",
+   "desc_th": "ฤดูกาล 2013/14",
+   "desc_en": "Season 2013/14",
+   "file": "jp-1314-v1.zip",
+   "size": 3990441099,
+   "unpacked": 3990417927,
+   "sha256": "9df7f963feee354d3133b3dd878e73ed3e93a366c4c6647eaa092c8df221d29f",
+   "parts": [
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jp-1314-v1.zip.001",
+     "size": 1900000000,
+     "sha256": "4335374ec30897864484e4d1e6df45080687b5f65d33b734881d0274fd4d40c9"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jp-1314-v1.zip.002",
+     "size": 1900000000,
+     "sha256": "5dd8662e39c63ae0ae8a9da2b170a6a6f52a83e69ced695fb806219114cbf0c7"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jp-1314-v1.zip.003",
+     "size": 190441099,
+     "sha256": "2e35d75061663b31448b63c6c3be32a26a6c888aa9f8a5aaa6092c5e0cb19ca2"
+    }
+   ]
   }
  ]
 }
