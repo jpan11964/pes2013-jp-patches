@@ -118,35 +118,1126 @@
   },
   {
    "id": "classic-2627",
-   "version": 1,
-   "name_th": "Pes 2013 classic JP patch 26-27 v.1",
-   "name_en": "Pes 2013 classic JP patch 26-27 v.1",
+   "version": 2,
+   "name_th": "Pes 2013 classic JP patch 26-27 v.1.1",
+   "name_en": "Pes 2013 classic JP patch 26-27 v.1.1",
    "desc_th": "ฤดูกาล 2026/27",
    "desc_en": "Season 2026/27",
-   "file": "classic-2627-v1.zip",
-   "size": 7158561362,
-   "unpacked": 7158524786,
-   "sha256": "bb4a39c53ca45d46631ded41e07af514b04d2d59ec69e1bf4a95296767e15abe",
+   "file": "classic-2627-v2.zip",
+   "size": 7803237212,
+   "unpacked": 7803200932,
+   "sha256": "2b3eb4f7c73b9fc18b69c4a20b265c7ef6a45ad59fb5a71ac38f6c0b7ba6db64",
    "parts": [
     {
-     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v1.zip.001",
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v2.zip.001",
      "size": 1900000000,
-     "sha256": "ed15f05a4efe0a93859e8e93b3ddac614a7356cdc11f8a0f710ddedce9535212"
+     "sha256": "7aa646360a5d806d26ea90a02a5d63ad27163c95b9d1aa81d6c4ee5e0bd82adb"
     },
     {
-     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v1.zip.002",
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v2.zip.002",
      "size": 1900000000,
-     "sha256": "5600752fc707f399232437ed49e1023a4d4c798864c29e14f52e7512f927e485"
+     "sha256": "68ab8893cb28bc0056b2bfaac0fd2cd4789e8a60d54eebc770d129eb0f04e138"
     },
     {
-     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v1.zip.003",
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v2.zip.003",
      "size": 1900000000,
-     "sha256": "413fe2f8e662048acb5b7b03b6a529189e278766480e2d91709f214ff47f95ea"
+     "sha256": "f1b6d3f29e3e0e35e6592d2a5ccdc69892ce40ead44326ad3de19804c120ec66"
     },
     {
-     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v1.zip.004",
-     "size": 1458561362,
-     "sha256": "1c7a483883b35820082686e9c1dcd782bdfc9fbc632c7de79be3442d81d91935"
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v2.zip.004",
+     "size": 1900000000,
+     "sha256": "978f8907d98e09632cdbf7ef43ea742f1f00ae7db079759b82cad7120405dca5"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v2.zip.005",
+     "size": 203237212,
+     "sha256": "4fe3c0c053322840abf9f55986ab4b777284a0f6be62f80eabf2cee2b1dede70"
+    }
+   ],
+   "version_name": "v.1.1",
+   "changes_th": "สกอร์บอร์ดใหม่สีม่วง · เสียงเชียร์ในสนามกลับมาครบ (บุก กลอง ร้องเชียร์) · หน้าและผมนักเตะใหม่ · แก้ชุด ชื่อทีม ธงชาติ และไลน์อัพ",
+   "changes_en": "New purple scoreboard · crowd reactions restored (attacks, drums, chants) · new faces and hair · kit, team name, flag and line-up fixes",
+   "changes_id": "Papan skor ungu baru · sorakan penonton kembali (serangan, drum, yel-yel) · wajah dan rambut baru · perbaikan jersei, nama tim, bendera dan susunan pemain",
+   "aka": [
+    "Pes 2013 classic JP patch 26-27 v.1",
+    "Pes 2013 classic JP_patch 26-27 v.1"
+   ],
+   "updates": [
+    {
+     "file": "classic-2627-v2-from-v1.zip",
+     "size": 5046406210,
+     "unpacked": 4840400336,
+     "sha256": "824012a006e320bd24ee67a4527b5d8b2ae21cac59f23d1c782da7cc598f88cd",
+     "parts": [
+      {
+       "name": "classic-2627-v2-from-v1.zip.001",
+       "size": 1900000000,
+       "sha256": "0a1855735d211d93870b072668f75e6d8dd72c30bd30bb407c88af982b36345e",
+       "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v2-from-v1.zip.001"
+      },
+      {
+       "name": "classic-2627-v2-from-v1.zip.002",
+       "size": 1900000000,
+       "sha256": "51cada5207e0ff4a9a967d925bcf544e246a2799a6a464675e5d45421ea2fde0",
+       "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v2-from-v1.zip.002"
+      },
+      {
+       "name": "classic-2627-v2-from-v1.zip.003",
+       "size": 1246406210,
+       "sha256": "c1193ab05b9e7bfae29ff3b48eeca54066738610ca1ea0a341043fbf5f996e35",
+       "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/classic-2627-v2-from-v1.zip.003"
+      }
+     ],
+     "from": 1,
+     "base": [
+      {
+       "p": "img/dt00_b.img",
+       "s": 184584192
+      },
+      {
+       "p": "img/dt00_e.img",
+       "s": 193662976
+      },
+      {
+       "p": "img/dt00_m.img",
+       "s": 290463744
+      },
+      {
+       "p": "img/dt00_s.img",
+       "s": 293220352
+      },
+      {
+       "p": "img/dt01.img",
+       "s": 1067515904
+      },
+      {
+       "p": "img/dt02.img",
+       "s": 293421056
+      },
+      {
+       "p": "img/dt03.img",
+       "s": 34404352
+      },
+      {
+       "p": "img/dt04.img",
+       "s": 11100160
+      },
+      {
+       "p": "img/dt05_a.img",
+       "s": 6633472
+      },
+      {
+       "p": "img/dt05_b.img",
+       "s": 6633472
+      },
+      {
+       "p": "img/dt05_e.img",
+       "s": 6633472
+      },
+      {
+       "p": "img/dt05_f.img",
+       "s": 6633472
+      },
+      {
+       "p": "img/dt05_n.img",
+       "s": 6633472
+      },
+      {
+       "p": "img/dt05_r.img",
+       "s": 6633472
+      },
+      {
+       "p": "img/dt05_s.img",
+       "s": 6633472
+      },
+      {
+       "p": "img/dt05_t.img",
+       "s": 6633472
+      },
+      {
+       "p": "img/dt05_v.img",
+       "s": 6633472
+      },
+      {
+       "p": "img/dt06.img",
+       "s": 131594240
+      },
+      {
+       "p": "img/dt0c.img",
+       "s": 3377555456
+      },
+      {
+       "p": "img/dt0d.img",
+       "s": 475709440
+      },
+      {
+       "p": "img/dt0f.img",
+       "s": 643784704
+      },
+      {
+       "p": "save/EDIT.bin",
+       "s": 7906768
+      },
+      {
+       "p": "save/FACE001.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE002.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE003.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE004.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE005.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE006.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE007.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE008.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE009.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE010.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE011.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE012.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE013.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE014.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE015.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE016.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE017.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE018.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE019.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE020.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE021.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE022.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE023.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE024.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE025.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE026.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE027.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE028.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE029.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE030.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE031.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE032.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE033.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE034.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE035.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE036.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE037.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE038.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE039.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE040.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE041.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE042.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE043.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE044.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE045.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE046.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE047.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE048.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE049.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE050.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE051.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE052.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE053.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE054.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE059.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE062.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE063.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE067.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE069.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE070.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE073.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE084.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE085.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE088.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE089.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE090.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE091.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE092.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE093.bin",
+       "s": 476512
+      },
+      {
+       "p": "save/FACE094.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE095.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE096.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE097.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE098.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE099.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE101.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE112.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE115.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE116.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE118.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE119.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE124.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE125.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE130.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/FACE328.bin",
+       "s": 131948
+      },
+      {
+       "p": "save/LCEMBLEM01.bin",
+       "s": 197417
+      },
+      {
+       "p": "save/LCEMBLEM02.bin",
+       "s": 197417
+      },
+      {
+       "p": "save/LCEMBLEM03.bin",
+       "s": 197417
+      },
+      {
+       "p": "save/LCEMBLEM04.bin",
+       "s": 197417
+      },
+      {
+       "p": "save/LCEMBLEM05.bin",
+       "s": 197417
+      },
+      {
+       "p": "save/LCEMBLEM06.bin",
+       "s": 197417
+      },
+      {
+       "p": "save/LCEMBLEM07.bin",
+       "s": 197417
+      },
+      {
+       "p": "save/LCEMBLEM08.bin",
+       "s": 197417
+      },
+      {
+       "p": "save/LCEMBLEM09.bin",
+       "s": 197417
+      },
+      {
+       "p": "save/LCEMBLEM10.bin",
+       "s": 197417
+      },
+      {
+       "p": "save/LIB201301.bin",
+       "s": 5243688
+      },
+      {
+       "p": "save/REPLAY01.bin",
+       "s": 4834616
+      },
+      {
+       "p": "save/ST_EXPORT01.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT02.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT03.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT04.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT05.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT06.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT07.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT08.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT09.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT10.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT11.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_EXPORT12.bin",
+       "s": 4424652
+      },
+      {
+       "p": "save/ST_FAR01.bin",
+       "s": 350537
+      },
+      {
+       "p": "save/ST_FAR02.bin",
+       "s": 350537
+      },
+      {
+       "p": "save/ST_FAR09.bin",
+       "s": 350537
+      },
+      {
+       "p": "save/ST_FAR18.bin",
+       "s": 350537
+      },
+      {
+       "p": "save/ST_FAR20.bin",
+       "s": 350537
+      },
+      {
+       "p": "save/ST_FAR27.bin",
+       "s": 350537
+      },
+      {
+       "p": "save/ST_FAR28.bin",
+       "s": 350537
+      },
+      {
+       "p": "save/ST_FAR29.bin",
+       "s": 350537
+      },
+      {
+       "p": "save/ST_FAR30.bin",
+       "s": 350537
+      },
+      {
+       "p": "save/ST_FAR32.bin",
+       "s": 350537
+      },
+      {
+       "p": "save/ST_FENCE002.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE003.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE004.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE007.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE008.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE009.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE010.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE037.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE038.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE039.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE040.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE041.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE042.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE053.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE057.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE058.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE059.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE060.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE085.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE086.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE087.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE088.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE089.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE092.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE101.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE102.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE103.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE104.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE105.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE106.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE107.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE108.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE118.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE121.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE122.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE123.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE124.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE134.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE135.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE136.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE137.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE138.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE169.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE170.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE171.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE172.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE178.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE183.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE184.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE185.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE246.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_FENCE265.bin",
+       "s": 175753
+      },
+      {
+       "p": "save/ST_ROOF_F01.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F02.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F05.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F09.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F10.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F11.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F12.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F19.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F20.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F21.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F42.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F54.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F61.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F62.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F63.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_ROOF_F64.bin",
+       "s": 22817
+      },
+      {
+       "p": "save/ST_THUMB01.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB02.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB03.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB04.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB05.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB06.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB07.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB08.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB09.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB10.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB11.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB12.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB13.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB14.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB15.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB16.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB17.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB18.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_THUMB19.bin",
+       "s": 66489
+      },
+      {
+       "p": "save/ST_WALL01.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL02.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL03.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL04.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL05.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL06.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL07.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL08.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL09.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL10.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL11.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL12.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL13.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL14.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL15.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL16.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL21.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL22.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL25.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL26.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL27.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL28.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL33.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL34.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL42.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL45.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL46.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL47.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL48.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL65.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL66.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL67.bin",
+       "s": 88385
+      },
+      {
+       "p": "save/ST_WALL68.bin",
+       "s": 88385
+      }
+     ],
+     "delete": [
+      "save/FACE093.bin"
+     ]
     }
    ]
   },
@@ -187,6 +1278,27 @@
      "sha256": "06142bb711789ecb6e55473b067f7f8ff6ec223d4afa9319f9bb20e7d8c7f2ac"
     }
    ]
+  },
+  {
+   "id": "indo-menu",
+   "version": 1,
+   "name_th": "ภาษาอินโด: เมนู",
+   "name_en": "Indonesian menu",
+   "desc_th": "เมนูอินโด · เลือกภาษาเมนูเป็น Bahasa Indonesia",
+   "desc_en": "Indonesian menu · set the menu language to Bahasa Indonesia",
+   "file": "indo-menu-v1.zip",
+   "size": 6406270,
+   "unpacked": 6406144,
+   "sha256": "6fe6ef8ead63eb791e3e74cc64818d40a20719316a40cb8fcd9265661b63f97d",
+   "parts": [
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/indo-menu-v1.zip",
+     "size": 6406270,
+     "sha256": "6fe6ef8ead63eb791e3e74cc64818d40a20719316a40cb8fcd9265661b63f97d"
+    }
+   ],
+   "name_id": "Menu Bahasa Indonesia",
+   "desc_id": "Menu Bahasa Indonesia · pilih bahasa menu Bahasa Indonesia"
   }
  ]
 }
