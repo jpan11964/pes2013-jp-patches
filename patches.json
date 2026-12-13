@@ -93,6 +93,52 @@
    "desc_id": "Patch pemain musim 2026/27 - wajah asli, jersei sesuai musim, logo tim, bola, seragam wasit, sepatu - mode Piala Dunia 2026 - papan skor baru - UI baru yang keren dari eFootball mobile (patch luar, diadaptasi dari JD PATCH versi PC)"
   },
   {
+   "id": "jd-2627-id",
+   "version": 1,
+   "name_th": "Pes 2013 JD Patch 26-27 (Bahasa Indonesia)",
+   "name_en": "Pes 2013 JD Patch 26-27 (Bahasa Indonesia)",
+   "desc_th": "แพตช์นักเตะฤดูกาล 2026/27 หน้านักเตะจริง ชุดแข่งตรงฤดูกาล โลโก้ทีม ลูกบอล ชุดกรรมการ รองเท้า - โหมดบอลโลก 2026 - สกอร์บอร์ดใหม่ - UI ใหม่สวยๆจาก eFootball มือถือ (แพตช์นอก ดัดแปลงจาก JD PATCH เวอร์ชัน PC)",
+   "desc_en": "Player patch for the 2026/27 season - real faces, season kits, team logos, balls, referee kits, boots - World Cup 2026 mode - new scoreboard - beautiful new UI from eFootball mobile (outside patch, adapted from the PC version of JD PATCH)",
+   "file": "jd-2627-id-v1.zip",
+   "size": 11331208409,
+   "unpacked": 11331203083,
+   "sha256": "5a67cfd26464c704c10704a7e796fcfdf9c98d9b9170ae790e0ca214a302e640",
+   "parts": [
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jd-2627-id-v1.zip.001",
+     "size": 1900000000,
+     "sha256": "738cb22e5c954e459b6796a33d9eb77e425885f65f5b054b23c10459a8c725f1"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jd-2627-id-v1.zip.002",
+     "size": 1900000000,
+     "sha256": "5abf44de3eb67a1801d8f837e472733d4cf4d72b1a9870850b3105733d108c6a"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jd-2627-id-v1.zip.003",
+     "size": 1900000000,
+     "sha256": "22795201124ad99a0ce6751cfd311febbb967a2ab86f4b1e0a954927fe8c5ce1"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jd-2627-id-v1.zip.004",
+     "size": 1900000000,
+     "sha256": "427ad52bbb3d1b776136a0c39411cfbba76972e4ce2ba993acc0c269d72eaac9"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jd-2627-id-v1.zip.005",
+     "size": 1900000000,
+     "sha256": "f3d8eb75d0a4432c3559c993a0800d32290d1590831a719c15937fd54ec4522c"
+    },
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/jd-2627-id-v1.zip.006",
+     "size": 1831208409,
+     "sha256": "9d795630ce89a1f942a624889fd86cd2362ce08a0dafaafaa1ffedb638cb8478"
+    }
+   ],
+   "name_id": "Pes 2013 JD Patch 26-27 (Bahasa Indonesia)",
+   "desc_id": "Patch pemain musim 2026/27 - wajah asli, jersei sesuai musim, logo tim, bola, seragam wasit, sepatu - mode Piala Dunia 2026 - papan skor baru - UI baru yang keren dari eFootball mobile (patch luar, diadaptasi dari JD PATCH versi PC)"
+  },
+  {
    "id": "jp-1213",
    "version": 1,
    "name_th": "Pes 2013 JP classic patch 12-13 v1.3",
