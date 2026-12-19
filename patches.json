@@ -1439,6 +1439,27 @@
    ]
   },
   {
+   "id": "menu-langs",
+   "version": 1,
+   "name_th": "ภาษาเมนูเกม",
+   "name_en": "Game menu languages",
+   "name_id": "Bahasa menu game",
+   "desc_th": "เมนูเดิมของเกม 6 ภาษา: อาหรับ โปรตุเกส ดัตช์ รัสเซีย สวีเดน ตุรกี · โหลดแล้วเลือกภาษาเมนูในหน้าตั้งค่า · ใช้กับแอป 1.3.0 ขึ้นไป",
+   "desc_en": "The game's own menus in 6 languages: Arabic, Portuguese, Dutch, Russian, Swedish, Turkish · then choose the menu language in the settings · for app 1.3.0 and later",
+   "desc_id": "Menu asli game dalam 6 bahasa: Arab, Portugis, Belanda, Rusia, Swedia, Turki · lalu pilih bahasa menu di pengaturan · untuk aplikasi 1.3.0 ke atas",
+   "file": "menu-langs-v1.zip",
+   "size": 39355014,
+   "unpacked": 39354368,
+   "sha256": "b55e6cb7411e041c7b3f7398419e277ed8248e756cd8144164a2b17d4e0b750e",
+   "parts": [
+    {
+     "url": "https://github.com/jpan11964/pes2013-jp-patches/releases/download/patches-v1/menu-langs-v1.zip",
+     "size": 39355014,
+     "sha256": "b55e6cb7411e041c7b3f7398419e277ed8248e756cd8144164a2b17d4e0b750e"
+    }
+   ]
+  },
+  {
    "id": "indo-menu",
    "version": 1,
    "name_th": "ภาษาอินโด: เมนู",
